@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>随机生成的网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            animation: slideUp 0.5s ease-out;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 2.5em;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .card h2 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+        
+        .card p {
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+        
+        .button {
+            background-color: #667eea;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .button:hover {
+            background-color: #764ba2;
+        }
+        
+        .footer {
+            text-align: center;
+            color: #666;
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 欢迎</h1>
+        
+        <div class="card">
+            <h2>随机生成的卡片 #1</h2>
+            <p>这是一个随机生成的HTML页面示例。该页面包含现代化的设计和流畅的动画效果，展示了如何创建一个美观的网页布局。</p>
+            <button class="button">查看更多</button>
+        </div>
+        
+        <div class="card">
+            <h2>随机生成的卡片 #2</h2>
+            <p>使用HTML5、CSS3以及现代的web技术，我们可以创建响应式和交互式的网页。这个示例展示了基本的结构和样式设计。</p>
+            <button class="button">了解详情</button>
+        </div>
+        
+        <div class="card">
+            <h2>随机生成的卡片 #3</h2>
+            <p>通过合理的布局和优化的用户体验，可以创建令人印象深刻的网页。每个卡片都包含了Hover动画效果，提升了交互体验。</p>
+            <button class="button">点击探索</button>
+        </div>
+        
+        <div class="footer">
+            <p>© 2026 随机生成网页 | 由 GitHub Copilot 创建</p>
+        </div>
+    </div>
+    
+    <script>
+        // 添加交互效果
+        document.querySelectorAll('.button').forEach(button => {
+            button.addEventListener('click', function() {
+                alert('按钮被点击了！这是一个随机生成的交互示例。');
+            });
+        });
+    </script>
+</body>
+</html>
